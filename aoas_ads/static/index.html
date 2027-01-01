@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="data:,">
+  <title>AOAS Ads V4 本地工作台</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#view">跳到主要内容</a>
+  <header class="topbar" id="topbar">
+    <div class="topbar-main">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <div class="brand-text">
+          <h1>AOAS Ads 工作台</h1>
+          <div class="brand-sub"><span id="appVersion">V4</span> · <span id="modeBadge" class="mode-badge" title="当前数据模式">连接中…</span></div>
+        </div>
+      </div>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#/overview" data-route="overview" class="nav-tab">总览 / 日报</a>
+        <a href="#/data" data-route="data" class="nav-tab">数据中心</a>
+        <a href="#/keywords" data-route="keywords" class="nav-tab">关键词 360</a>
+        <a href="#/ranks" data-route="ranks" class="nav-tab">自然位追踪</a>
+        <a href="#/rules" data-route="rules" class="nav-tab">规则与设置</a>
+        <a href="#/exports" data-route="exports" class="nav-tab">复盘与导出</a>
+        <a href="#/settings" data-route="settings" class="nav-tab">设置</a>
+      </nav>
+      <div class="topbar-controls">
+        <label class="scope-picker">
+          <span class="scope-label">产品</span>
+          <select id="scopeSelect" aria-label="选择产品范围"></select>
+        </label>
+        <div id="dataStatus" class="data-status" aria-live="polite">数据状态加载中…</div>
+        <div class="topbar-actions">
+          <button id="backupBtn" type="button" class="btn btn-default" title="调用本地备份接口，生成普通（最小）备份：数据库与配置/设置；完整备份与恢复请到数据中心备份区">手动备份</button>
+          <button id="shutdownBtn" type="button" class="btn btn-outline-danger" title="停止本地工作台服务">退出工作台</button>
+        </div>
+      </div>
+    </div>
+    <div id="topError" class="top-error" role="alert" hidden></div>
+  </header>
+
+  <main id="view" class="view" tabindex="-1" aria-live="polite">
+    <div class="loading">正在加载工作台…</div>
+  </main>
+
+  <div id="modalRoot"></div>
+  <div id="toastRoot" class="toast-root" aria-live="polite" aria-atomic="false"></div>
+  <noscript>
+    <div class="noscript">本工作台需要启用 JavaScript 才能运行（仅使用本地资源，不联网）。</div>
+  </noscript>
+
+  <script src="/static/chart.umd.min.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

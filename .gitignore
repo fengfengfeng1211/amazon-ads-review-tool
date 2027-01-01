@@ -21,3 +21,5 @@ dist_*/
 __pycache__/
 *.pyc
 .pytest_cache/
+.aoas-dev/
+.venv*/

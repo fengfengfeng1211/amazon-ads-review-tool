@@ -1,0 +1,8 @@
+# AOAS Ads V4 开发/测试依赖
+-r requirements-v4-run.txt
+# 当前 T1 测试使用标准库 unittest，无需 pytest 也能运行：
+#   python tests/v4/test_foundation.py
+# 安装 pytest 后可执行 `python -m pytest tests/v4 -q`；conftest.py 已提供 aoas_data_dir fixture。
+pytest>=8.0
+# 第三阶段（M6/M7）打包使用，首批不安装。
+pyinstaller>=6.0
